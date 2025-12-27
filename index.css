@@ -1,0 +1,68 @@
+ 
+        h2 {
+            color: blue;
+        }
+        h3 {
+            color: green;
+        }
+        h4 {
+            color: orange;
+        }
+        h5 {
+            color: purple;
+        }
+        h6 {
+            color: brown;
+        }
+
+        body{
+background-color: rgb(244, 244, 236);
+        }
+
+
+        .form_class{
+            color: #000;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .img1{
+            width:800px;
+            height: 400px;
+                
+        }
+
+        h1{
+        font-size: 60px; 
+        color: #40dab6;
+            }
+        .mainh1{
+            font-size: 10px;
+            color:black
+        }
+
+        #mainid{
+        color: red;
+        }
+
+
+
+
+        .box{
+        display: flex;
+        height: 40vh;
+        width: 80vw;
+        border: 2px solid black;
+        justify-content:space-between;
+        align-items: center;
+        padding: 4vw;
+        margin: 2vw;
+        }
+
+
+
+        @media (max-width:800px) {
+           .img1 
+           {
+            width:400px ;
+            height:200px ;
+           }
+        }
